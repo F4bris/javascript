@@ -1,3 +1,5 @@
+import {ValidationError} from "./errors.js";
+
 class Currency {
     static #VALID_CODES = ['USD', 'EUR', 'GBP', 'JPY'];
     #code;
@@ -5,7 +7,7 @@ class Currency {
     constructor(code) {
         //se hacen cumplir las reglas de negocio
         if(!Currency.#VALID_CODES.includes(code))
-            throw new Error(`Invalid code: ${code}. Must be on of ${Currency.#VALID_CODES.join(', ')}`);
+            throw new ValidationError(`Invalid code: ${code}. Must be on of ${Currency.#VALID_CODES.join(', ')}`);
         this.code = code;
 
     }

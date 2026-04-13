@@ -4,10 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c551179c-3e09-4ac9-bb53-1e1dd7d34d22" name="Changes" comment="chore: inicial commit">
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/shared/domain/model/currency.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+    <list default="true" id="c551179c-3e09-4ac9-bb53-1e1dd7d34d22" name="Changes" comment="feat: add currency">
+      <change afterPath="$PROJECT_DIR$/src/shared/domain/model/errors.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/shared/domain/model/uuid.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -41,6 +40,9 @@
     &quot;accountId&quot;: &quot;24e9f636-d2c5-4bc9-ac9c-50f2c6e1a672&quot;
   }
 }</component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="AISelfReview" />
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 1,
   &quot;fromUser&quot;: false
@@ -54,6 +56,7 @@
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
@@ -104,7 +107,7 @@
       <workItem from="1776116379531" duration="128000" />
       <workItem from="1776116546496" duration="1345000" />
       <workItem from="1776117915712" duration="644000" />
-      <workItem from="1776118599934" duration="1471000" />
+      <workItem from="1776118599934" duration="2195000" />
     </task>
     <task id="LOCAL-00001" summary="chore: inicial commit">
       <option name="closed" value="true" />
@@ -114,7 +117,15 @@
       <option name="project" value="LOCAL" />
       <updated>1776117194887</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="feat: add currency">
+      <option name="closed" value="true" />
+      <created>1776120228561</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1776120228561</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -122,7 +133,8 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="chore: inicial commit" />
-    <option name="LAST_COMMIT_MESSAGE" value="chore: inicial commit" />
+    <MESSAGE value="feat: add currency" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: add currency" />
   </component>
   <component name="github-copilot-workspace">
     <instructionFileLocations>
